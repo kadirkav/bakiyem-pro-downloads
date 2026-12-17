@@ -1,0 +1,89 @@
+{
+  "manifest": {
+    "schema": 1,
+    "sequence": 101,
+    "webVersion": "1.0.1",
+    "packageVersion": "1.0.1",
+    "publishedAt": "2026-12-17T14:15:42.211Z",
+    "notes": [
+      "Ayarlar’da herkese açık, imzalı güncelleme merkezi eklendi.",
+      "Kurulum paketleri indirmeden önce boyut ve SHA256 ile doğrulanır.",
+      "Web uygulaması ve kurulum başlatıcısı ayrı güncellenir."
+    ],
+    "packages": [
+      {
+        "platform": "windows",
+        "name": "BAKIYEM_PRO_Setup_x64.exe",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/b77f64b3564c98798d1f3e85c25b45adfa1ff4ed/v1.0.1/BAKIYEM_PRO_Setup_x64.exe",
+        "bytes": 2075980,
+        "sha256": "bfc388c3d7d81f530420856f22625980122a56be671dcec7f992317582c139ff",
+        "signature": {
+          "type": "unsigned-windows"
+        }
+      },
+      {
+        "platform": "windows",
+        "name": "BAKIYEM_PRO_Portable_x64.exe",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/b77f64b3564c98798d1f3e85c25b45adfa1ff4ed/v1.0.1/BAKIYEM_PRO_Portable_x64.exe",
+        "bytes": 8716800,
+        "sha256": "f652714abfd8bdccb0b7d80e402effcc2d4cd90f9efe0ec1789358abf00e56da",
+        "signature": {
+          "type": "unsigned-windows"
+        }
+      },
+      {
+        "platform": "windows",
+        "name": "BAKIYEM_PRO_x64.msi",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/b77f64b3564c98798d1f3e85c25b45adfa1ff4ed/v1.0.1/BAKIYEM_PRO_x64.msi",
+        "bytes": 3063808,
+        "sha256": "507df07b447bdebe227d93f12e2ca99f760ddb0d5159a3e3ed32991fe7747683",
+        "signature": {
+          "type": "unsigned-windows"
+        }
+      },
+      {
+        "platform": "android",
+        "name": "BAKIYEM_PRO.apk",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/b77f64b3564c98798d1f3e85c25b45adfa1ff4ed/v1.0.1/BAKIYEM_PRO.apk",
+        "bytes": 1084933,
+        "sha256": "8138842ae57d68fd3c5e5e247b90fd09b283edea55831749e6810d2690e1d759",
+        "signature": {
+          "type": "android",
+          "certificateSha256": "3f790d6cbbbd0e6295877ba3a05be4dfb64c59b2018155d6268a2bce19e27310"
+        }
+      },
+      {
+        "platform": "android",
+        "name": "BAKIYEM_PRO.aab",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/b77f64b3564c98798d1f3e85c25b45adfa1ff4ed/v1.0.1/BAKIYEM_PRO.aab",
+        "bytes": 1060949,
+        "sha256": "6468c74c57361b2536a0ff4fa9fe2272571d9362f9f66816662a356bb643ea9b",
+        "signature": {
+          "type": "android",
+          "certificateSha256": "3f790d6cbbbd0e6295877ba3a05be4dfb64c59b2018155d6268a2bce19e27310"
+        }
+      },
+      {
+        "platform": "macos-arm64",
+        "name": "BAKIYEM_PRO_AppleSilicon.dmg",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/b77f64b3564c98798d1f3e85c25b45adfa1ff4ed/v1.0.1/BAKIYEM_PRO_AppleSilicon.dmg",
+        "bytes": 4218428,
+        "sha256": "0320c86aa8798358c22ed07f386bff25fa6b332100b09a2f85143531cc51be84",
+        "signature": {
+          "type": "unnotarized-macos"
+        }
+      },
+      {
+        "platform": "macos-x64",
+        "name": "BAKIYEM_PRO_Intel.dmg",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/b77f64b3564c98798d1f3e85c25b45adfa1ff4ed/v1.0.1/BAKIYEM_PRO_Intel.dmg",
+        "bytes": 4303358,
+        "sha256": "47d894eca31a79519dcc51369d70fd0e71eb605a954ca1b786c12280175eb302",
+        "signature": {
+          "type": "unnotarized-macos"
+        }
+      }
+    ]
+  },
+  "signature": "VNr70O6wgQ/hY3qobEDNr5S/ZEi18hCS/rlWkXv8iCaWp3BKS9hksOMxF02d1SibFZ4TKKW/BSJODyvKm7+f9A=="
+}
