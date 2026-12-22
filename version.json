@@ -1,15 +1,15 @@
 {
   "manifest": {
     "schema": 1,
-    "sequence": 111,
-    "webVersion": "1.0.1",
+    "sequence": 121,
+    "webVersion": "1.2.0",
     "packageVersion": "1.0.1",
-    "desktopPackageVersion": "1.1.1",
-    "publishedAt": "2026-12-19T07:59:27.430Z",
+    "desktopPackageVersion": "1.2.0",
+    "publishedAt": "2026-12-22T08:11:28.468Z",
     "notes": [
-      "Drive durum sorgusu yedekleme işleminden bağımsız çalışır.",
-      "Sayfa geçişlerinde Drive işlem kilitleri korunur; zaman aşımı ve hata sonuçları gösterilir.",
-      "Google Drive yedekleme, bağlantı kaldırma ve son başarılı yedek tarihi iyileştirildi."
+      "14 raporda orijinal logo, Excel A4 baskı düzeni, ortak kurumsal renkler ve PDF sayfa geçişleri iyileştirildi.",
+      "Mobil rapor seçimi, çevrimdışı çalışma ve tek PIN doğrulaması düzeltmeleri dahil edildi.",
+      "Google Drive yedekleme yükleme doğrulaması ve güvenli bağlantı düzeltmeleri dahil edildi."
     ],
     "packages": [
       {
@@ -37,9 +37,9 @@
       {
         "platform": "windows",
         "name": "BAKIYEM_PRO_Setup_x64.exe",
-        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/27f87dd2cb7e8f60b3003d9712859d070a9c248a/v1.1.1/BAKIYEM_PRO_Setup_x64.exe",
-        "bytes": 5330984,
-        "sha256": "34ed60f8cb04cd947d3ccb9b2e8b5c141b65b724c29453b7d64bdcdeedf71e5c",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/6d28ab4fbabc1943abcede9c71e1fd560078e724/v1.2.0/BAKIYEM_PRO_Setup_x64.exe",
+        "bytes": 5832211,
+        "sha256": "d8f2bc89ee18ef82b66525266466efb106984bbaa83f02430a3f7dc94fc09ac4",
         "signature": {
           "type": "unsigned-windows"
         }
@@ -47,9 +47,9 @@
       {
         "platform": "windows",
         "name": "BAKIYEM_PRO_x64.msi",
-        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/27f87dd2cb7e8f60b3003d9712859d070a9c248a/v1.1.1/BAKIYEM_PRO_x64.msi",
-        "bytes": 6733824,
-        "sha256": "2511a1afe14b6cb62849b83aaa89e3fa4d0095cdfedb64178f06433bad091e46",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/6d28ab4fbabc1943abcede9c71e1fd560078e724/v1.2.0/BAKIYEM_PRO_x64.msi",
+        "bytes": 7229440,
+        "sha256": "614c013f867fcb5b50e0d9b836b19eb40362a4e0894276426d27280f606ce3c3",
         "signature": {
           "type": "unsigned-windows"
         }
@@ -57,9 +57,9 @@
       {
         "platform": "macos-arm64",
         "name": "BAKIYEM_PRO_AppleSilicon.dmg",
-        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/27f87dd2cb7e8f60b3003d9712859d070a9c248a/v1.1.1/BAKIYEM_PRO_AppleSilicon.dmg",
-        "bytes": 7929238,
-        "sha256": "a92e0b59f912655351196a46c4705d2e63820e04dddce70c712b72ef165e4dc6",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/6d28ab4fbabc1943abcede9c71e1fd560078e724/v1.2.0/BAKIYEM_PRO_AppleSilicon.dmg",
+        "bytes": 8415571,
+        "sha256": "b57dca9ee47a385bf641957cf7a959babd5babcc1c198cda97ef874f45b99d14",
         "signature": {
           "type": "unnotarized-macos"
         }
@@ -67,14 +67,14 @@
       {
         "platform": "macos-x64",
         "name": "BAKIYEM_PRO_Intel.dmg",
-        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/27f87dd2cb7e8f60b3003d9712859d070a9c248a/v1.1.1/BAKIYEM_PRO_Intel.dmg",
-        "bytes": 8035421,
-        "sha256": "909a72bb534e623f000336586b32443f1ed2db881e0b286fab17bc307f45b1b1",
+        "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/6d28ab4fbabc1943abcede9c71e1fd560078e724/v1.2.0/BAKIYEM_PRO_Intel.dmg",
+        "bytes": 8540813,
+        "sha256": "a2bb91098a62abf566d75a061d86a6919a137a722914cf7a0964632bfaee1bc0",
         "signature": {
           "type": "unnotarized-macos"
         }
       }
     ]
   },
-  "signature": "+hCrNfF5q15CUpGAbouNvL5YRtwK8P47gOoYljx4AgX6lAhviW2TYSytZfe343FKn/Im63PC4nTKBt6CSK0Ikg=="
+  "signature": "U7b4cBll1Grd1epkDKeDHYLjH4pVYqrKaDtN4uKzbIEcarJGUXvV5h/lN6mJjVJRSfUEfJUT0j/HIBITGUu51g=="
 }
