@@ -1,6 +1,6 @@
 # Bakiyem Pro dağıtımı
 
-Windows ve macOS için güncel masaüstü sürümü **V1.2.0**. İndirilebilir kurucular, güncelleme arşivleri ve SHA256 özetleri [V1.2.0 dosyalarında](v1.2.0) bulunur. Android V1.0.1 paketleri ve iPhone/iPad PWA dağıtımı korunmaktadır.
+Windows ve macOS için güncel masaüstü sürümü **V1.2.1**. İndirilebilir kurucular, güncelleme arşivleri ve SHA256 özetleri [V1.2.1 dosyalarında](v1.2.1) bulunur. Android V1.2.1 APK ve AAB paketleri aynı klasördedir. iPhone/iPad için Safari PWA kullanılabilir.
 
 - [İmzalı sürüm kataloğu](https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/main/version.json)
 - [İmzalı Tauri güncelleme kataloğu](https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/main/desktop-latest.json)
