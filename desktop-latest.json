@@ -1,45 +1,45 @@
 {
-  "version": "1.2.1",
-  "notes": "Tekli ve toplu silme işlemleri tek yönetici PIN onayıyla tamamlanır.\nHesap e-postası ve sunucudan alınan üyelik planı gösterilir.\nÜç yanlış PIN denemesinde 15 dakikalık kilit uygulanır.",
-  "pub_date": "2026-12-29T10:10:30.381Z",
+  "version": "1.2.2",
+  "notes": "Müşteriler bağlı kayıtlarıyla birlikte incelenebilir, arşivlenebilir veya tek yönetici PIN onayıyla silinebilir.\nMasaüstünde bulut hesabı bağlantısı düzeltildi.\nTahsilat uyarıları ve silme onayları uygulama içinde gösterilir.",
+  "pub_date": "2026-12-30T07:45:51.711Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/5acbdeb0ee66f20a692b48637c8eca703a6ad2b8/v1.2.1/BAKIYEM_PRO_Setup_x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWnZGanFSRWtZNzg3K05JbENMeTM0Vys4UlBGN2pTaXNTcGU2SjBOSHdSQVc3dTdlUVJ2TGVCU1JVZytCZ1B1Y05GcjJrQmlyS0ppcE43cHZodGdpRDZnRWo1QnVldFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM4OTA4CWZpbGU6QkFLSVlFTV9QUk9fU2V0dXBfeDY0LmV4ZQl2ZXJzaW9uOjEuMi4xCkI5UXkxdUQ2Tmc0Q2xCQURWeGhLOURVLzJ1emdtNk0rdHNYZFpCZ1h0OGtaWklwZHFvd3hkS09CKy9PME5RQXJ4NHhFS3FNYkNMaGRUM29hRS9hUUJ3PT0K"
+      "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/8374bfdbee59bb004e596ff87aefb23ba6056d4f/v1.2.2/BAKIYEM_PRO_Setup_x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWnZGanFSRWtZNzBHQkJWRUJETkJyclJDTUlWemtobTlwOVh0NWtXd2locC85dDhrOW9Nd2tGWHV4ZkFkWG4wVERYZGhGZlA1bmJBalUvZUdBYUpxdmp0V0djUTBMNWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU0OTYxCWZpbGU6QkFLSVlFTV9QUk9fU2V0dXBfeDY0LmV4ZQl2ZXJzaW9uOjEuMi4yCmZPMVcxYkI3SnZFNnpNS1lBR0FGOVJWdk9iT1NNUGdjS0tHWmpSeVdiZ3F3a2s5Tk8xSUtpUzZkcW84QWNSWGRDRldMOStBWW1WeFk4dGk0YlFFUENRPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/5acbdeb0ee66f20a692b48637c8eca703a6ad2b8/v1.2.1/BAKIYEM_PRO_x64.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWnZGanFSRWtZN3pyL0dxYWc3ZzdHTFhtWXpDR0JLV1daWFBrZGNBSkcrYUlWYmtNOVJPc1hTeVpkMFhySVFHdVVUbzZUOHg1MndjR3lTYmRISHpGdUJXWDJKL3JjQUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM4OTA5CWZpbGU6QkFLSVlFTV9QUk9feDY0Lm1zaQl2ZXJzaW9uOjEuMi4xCnBDbE9iZlJYN0MwNmlOYStLK1lyWmpWQW1LblN2YjlsZ0YwYVBvb1oyZ2daelNjd1U3U2tPL0VxZm1vRjROWjZVWmZQdm9oakZwV2ttdFR6TEJLN0J3PT0K"
+      "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/8374bfdbee59bb004e596ff87aefb23ba6056d4f/v1.2.2/BAKIYEM_PRO_x64.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWnZGanFSRWtZNzNkTVhLdktCOCtvRE5lanQ4cGNFRHBuZDJReUlrWHRiMkpSNWk4WDZwNnd1bFE2RWNKUHFTam83TFc3UTlUeSt2WnRaYkgyS3BTTVZ3QmVLbVVISndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU0OTYyCWZpbGU6QkFLSVlFTV9QUk9feDY0Lm1zaQl2ZXJzaW9uOjEuMi4yCittV2RiWFcxbzFXV1RQVktjbnp0TXVGb1VHNkpaaGFJeVYxYTlicFo2dWxmRkFKTFBreFBIK1VsVGRNL2dKa1FDZHU4dVYrMmNXaDNQTVl3UXBBMEFnPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/5acbdeb0ee66f20a692b48637c8eca703a6ad2b8/v1.2.1/BAKIYEM_PRO_AppleSilicon.dmg.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWnZGanFSRWtZNzFiY096aDdPRkhSZHVjZGRTeXRFb3Bnc2p6bDFiZW5hTFZablpSakdHMi94b2x5anBOS2o0U1JrdkphY1FNd3BVcnRhcXc0Q1RTQW9LUHVGakN3Q0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM4MzkyCWZpbGU6QkFLSVlFTV9QUk9fQXBwbGVTaWxpY29uLmRtZy5hcHAudGFyLmd6CXZlcnNpb246MS4yLjEKemNWWSthOEg4MjVFRW1lZDR0R3RVOUFCNmxtaUtwSEJ0YXVQMU5aT205ZHR4Y1lkaWhWajJtNkxIQ0lkbjgxUnpDbXBCV21LaEpxTWcvZjcwRk05Q0E9PQo="
+      "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/8374bfdbee59bb004e596ff87aefb23ba6056d4f/v1.2.2/BAKIYEM_PRO_AppleSilicon.dmg.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWnZGanFSRWtZNzdCVXJ3b00vREh3c3F2RHJQUmRyYnkyb1QxTDJkUlZRRDYwejNHaVdHbktTYU0rTlJpQkhBaG5FWUdwcDFDM3g1cUhsektNV09vclhEZmtENUQxN1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU0NDIyCWZpbGU6QkFLSVlFTV9QUk9fQXBwbGVTaWxpY29uLmRtZy5hcHAudGFyLmd6CXZlcnNpb246MS4yLjIKUXRaQ3ROTnJ2bGZTNm03cEdDRVhmNnNuSUVkQU1ZSFhOSWQ1NTBCTEtub2JYT2wrRjRiMkhGYzkzb3pBY2hLWFJ6NWY2M2VYM1c3Qmh4NHh6Q2FzRFE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/5acbdeb0ee66f20a692b48637c8eca703a6ad2b8/v1.2.1/BAKIYEM_PRO_Intel.dmg.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWnZGanFSRWtZN3o3RDQ3S2JDR2pMaGV1cmhRWjZwV2xYdzIxMUc4TjhuempSd0tnUzVCMWhxNEs5d2xWQWdmWWovS0crNXQzRWtCTWR4YzRBbEE4dXRwN0FFbncxamdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM5MDEyCWZpbGU6QkFLSVlFTV9QUk9fSW50ZWwuZG1nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMQpqeEFvNmJZb1UwUUlTUFBmeDRyQXF3Wk5HdTk1UW5jYm8yYjhNU1pQekFhMXQ5YktNZE15QTJQdU8xaStDNlBDZ2xBQ2c3KzNIaS91aEpJT3RVVHBEUT09Cg=="
+      "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/8374bfdbee59bb004e596ff87aefb23ba6056d4f/v1.2.2/BAKIYEM_PRO_Intel.dmg.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWnZGanFSRWtZNzljT053UXAvcE9sSzJvMzdackFXZm5kRmtsSmhaOU1FeUtmTzhZNWUvaTlGMTIzdHpCVVRuVXNMY2VkakxjUHh2WkM4TEl1d1ZJdWNEV09qUjlKRHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE2NzI1CWZpbGU6QkFLSVlFTV9QUk9fSW50ZWwuZG1nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMgpPeGpCQ2tDWFF5Vm04YjRDM1l4RXR4aW5xWHdzandFOTI0UU5hTWxoQzJWbmI5SHIzKzJnZ29sQ3RvZStpR1pLemZzeEpEQnAvYWwvQ1h1Y2NKVTFCZz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/5acbdeb0ee66f20a692b48637c8eca703a6ad2b8/v1.2.1/BAKIYEM_PRO_Setup_x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWnZGanFSRWtZNzg3K05JbENMeTM0Vys4UlBGN2pTaXNTcGU2SjBOSHdSQVc3dTdlUVJ2TGVCU1JVZytCZ1B1Y05GcjJrQmlyS0ppcE43cHZodGdpRDZnRWo1QnVldFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM4OTA4CWZpbGU6QkFLSVlFTV9QUk9fU2V0dXBfeDY0LmV4ZQl2ZXJzaW9uOjEuMi4xCkI5UXkxdUQ2Tmc0Q2xCQURWeGhLOURVLzJ1emdtNk0rdHNYZFpCZ1h0OGtaWklwZHFvd3hkS09CKy9PME5RQXJ4NHhFS3FNYkNMaGRUM29hRS9hUUJ3PT0K"
+      "url": "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/8374bfdbee59bb004e596ff87aefb23ba6056d4f/v1.2.2/BAKIYEM_PRO_Setup_x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWnZGanFSRWtZNzBHQkJWRUJETkJyclJDTUlWemtobTlwOVh0NWtXd2locC85dDhrOW9Nd2tGWHV4ZkFkWG4wVERYZGhGZlA1bmJBalUvZUdBYUpxdmp0V0djUTBMNWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU0OTYxCWZpbGU6QkFLSVlFTV9QUk9fU2V0dXBfeDY0LmV4ZQl2ZXJzaW9uOjEuMi4yCmZPMVcxYkI3SnZFNnpNS1lBR0FGOVJWdk9iT1NNUGdjS0tHWmpSeVdiZ3F3a2s5Tk8xSUtpUzZkcW84QWNSWGRDRldMOStBWW1WeFk4dGk0YlFFUENRPT0K"
     }
   },
   "integrity": {
-    "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/5acbdeb0ee66f20a692b48637c8eca703a6ad2b8/v1.2.1/BAKIYEM_PRO_Setup_x64.exe": {
-      "bytes": 5831022,
-      "sha256": "5f07f0957e7f3bab40abc56bac9b177e4c69cf4556c91de049843bb615b02462"
+    "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/8374bfdbee59bb004e596ff87aefb23ba6056d4f/v1.2.2/BAKIYEM_PRO_Setup_x64.exe": {
+      "bytes": 5835781,
+      "sha256": "acf2d25fba07b9583a78b8dbb13e42adcb8534258fcacaa477f4d51c3ee8bc2a"
     },
-    "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/5acbdeb0ee66f20a692b48637c8eca703a6ad2b8/v1.2.1/BAKIYEM_PRO_x64.msi": {
-      "bytes": 7229440,
-      "sha256": "d4b65c00490442e3e68d4671a792010b6c157e8ab959e252ab2946c624dd75ba"
+    "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/8374bfdbee59bb004e596ff87aefb23ba6056d4f/v1.2.2/BAKIYEM_PRO_x64.msi": {
+      "bytes": 7233536,
+      "sha256": "dcaaa6ff602ae25f1c5aaf14dd3af528d7f16fda240b32558a818d537e2a107f"
     },
-    "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/5acbdeb0ee66f20a692b48637c8eca703a6ad2b8/v1.2.1/BAKIYEM_PRO_AppleSilicon.dmg.app.tar.gz": {
-      "bytes": 7691669,
-      "sha256": "2c5583f1ce8757bc566b97163be67cc31b6dd9c64b645c8dbe3275c146a162bf"
+    "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/8374bfdbee59bb004e596ff87aefb23ba6056d4f/v1.2.2/BAKIYEM_PRO_AppleSilicon.dmg.app.tar.gz": {
+      "bytes": 7692376,
+      "sha256": "29b3be9eaaf630612840a78feec9e906fe75ac42fa5ecefa286a96fee4fd8fa3"
     },
-    "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/5acbdeb0ee66f20a692b48637c8eca703a6ad2b8/v1.2.1/BAKIYEM_PRO_Intel.dmg.app.tar.gz": {
-      "bytes": 7809155,
-      "sha256": "1173a17f8fbb3604f4b9c311450eb3bad3f0fb8fdd832fec300bde7f1a5a8674"
+    "https://raw.githubusercontent.com/kadirkav/bakiyem-pro-downloads/8374bfdbee59bb004e596ff87aefb23ba6056d4f/v1.2.2/BAKIYEM_PRO_Intel.dmg.app.tar.gz": {
+      "bytes": 7809547,
+      "sha256": "ac7666956b1417f8e8824112a6fa28e51b3be1ced3cead63ad46279ebbc28485"
     }
   }
 }
